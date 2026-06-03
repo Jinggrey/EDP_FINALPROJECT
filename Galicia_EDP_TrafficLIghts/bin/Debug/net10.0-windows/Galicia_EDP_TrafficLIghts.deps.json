@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Galicia_EDP_TrafficLIghts/1.0.0": {
+        "runtime": {
+          "Galicia_EDP_TrafficLIghts.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Galicia_EDP_TrafficLIghts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

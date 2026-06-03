@@ -1,0 +1,14 @@
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\bin\Debug\net10.0-windows\Galicia_EDP_TrafficLIghts.exe
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\bin\Debug\net10.0-windows\Galicia_EDP_TrafficLIghts.deps.json
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\bin\Debug\net10.0-windows\Galicia_EDP_TrafficLIghts.runtimeconfig.json
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\bin\Debug\net10.0-windows\Galicia_EDP_TrafficLIghts.dll
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\bin\Debug\net10.0-windows\Galicia_EDP_TrafficLIghts.pdb
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\obj\Debug\net10.0-windows\Galicia_EDP_TrafficLIghts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\obj\Debug\net10.0-windows\Galicia_EDP_TrafficLIghts.AssemblyInfoInputs.cache
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\obj\Debug\net10.0-windows\Galicia_EDP_TrafficLIghts.AssemblyInfo.vb
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\obj\Debug\net10.0-windows\Galicia_EDP_TrafficLIghts.vbproj.CoreCompileInputs.cache
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\obj\Debug\net10.0-windows\Galicia_EDP_TrafficLIghts.dll
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\obj\Debug\net10.0-windows\refint\Galicia_EDP_TrafficLIghts.dll
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\obj\Debug\net10.0-windows\Galicia_EDP_TrafficLIghts.pdb
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\obj\Debug\net10.0-windows\Galicia_EDP_TrafficLIghts.genruntimeconfig.cache
+C:\Users\npray\OneDrive\Documents\Visual Studio Projects\Galicia_EDP_TrafficLIghts\obj\Debug\net10.0-windows\ref\Galicia_EDP_TrafficLIghts.dll
